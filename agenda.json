@@ -1,5 +1,25 @@
 [
   {
+    "arquivo": "stories/2026-12-15-promo-1.jpg",
+    "quando": "2026-12-15T17:30:00-03:00",
+    "layout": "preco"
+  },
+  {
+    "arquivo": "stories/2026-12-15-promo-2.jpg",
+    "quando": "2026-12-15T17:32:00-03:00",
+    "layout": "mascote"
+  },
+  {
+    "arquivo": "stories/2026-12-15-promo-3.jpg",
+    "quando": "2026-12-15T20:30:00-03:00",
+    "layout": "preco"
+  },
+  {
+    "arquivo": "stories/2026-12-15-promo-4.jpg",
+    "quando": "2026-12-15T20:32:00-03:00",
+    "layout": "mascote"
+  },
+  {
     "arquivo": "stories/2026-12-16-1.jpg",
     "quando": "2026-12-16T08:00:00-03:00",
     "layout": "mascote"
