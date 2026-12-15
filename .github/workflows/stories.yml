@@ -1,0 +1,29 @@
+name: Stories do Well
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: stories
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publicar Stories da hora
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_HOST: ${{ vars.IG_HOST }}
+        run: node publicar.mjs
+      - name: Guardar o que já foi publicado
+        if: always()
+        run: |
+          git config user.name "robo-stories"
+          git config user.email "robo-stories@users.noreply.github.com"
+          git add publicados.json
+          git diff --cached --quiet || (git commit -m "Stories publicados" && git push)
