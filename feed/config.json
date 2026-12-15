@@ -1,0 +1,11 @@
+{
+  "horario_padrao": "19:00",
+  "fuso": "-03:00",
+  "atraso_maximo_horas": 3,
+  "dias": {
+    "segunda": { "formato": "adivinha", "tipo": "REELS", "duracao_s": [8, 12] },
+    "quarta": { "formato": "carrossel", "tipo": "CARROSSEL", "telas": 6 },
+    "quinta": { "formato": "whatsapp", "tipo": "REELS", "duracao_s": [10, 15] },
+    "sabado": { "formato": "reacao", "tipo": "REELS", "duracao_s": [6, 10] }
+  }
+}
