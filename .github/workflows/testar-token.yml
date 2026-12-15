@@ -1,0 +1,26 @@
+name: Testar token (só leitura)
+on:
+  workflow_dispatch: {}
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir conta, permissões e leitura de métricas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          API=https://graph.instagram.com/v24.0
+          echo "== Conta"
+          curl -s "$API/me?fields=user_id,username&access_token=$IG_TOKEN" | jq '{username, ok: (.user_id != null), erro: .error.message}'
+          echo "== Limite de publicação"
+          curl -s "$API/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config&access_token=$IG_TOKEN" | jq -c .
+          echo "== Métricas do último post do feed"
+          MID=$(curl -s "$API/$IG_USER_ID/media?fields=id,media_product_type,timestamp&limit=1&access_token=$IG_TOKEN" | jq -r '.data[0].id // empty')
+          if [ -n "$MID" ]; then
+            curl -s "$API/$MID/insights?metric=reach,likes,saved,shares,views&access_token=$IG_TOKEN" | jq -c '{metricas: [.data[]? | {(.name): .values[0].value}] , erro: .error.message}'
+          else echo "nenhum post no feed ainda"; fi
+          echo "== Métricas dos stories no ar"
+          curl -s "$API/$IG_USER_ID/stories?fields=id,timestamp&access_token=$IG_TOKEN" | jq -r '.data[]?.id' | head -3 | while read SID; do
+            curl -s "$API/$SID/insights?metric=reach,views,shares,navigation&access_token=$IG_TOKEN" | jq -c '{story: "'$SID'", metricas: [.data[]? | {(.name): .values[0].value}], erro: .error.message}'
+          done
