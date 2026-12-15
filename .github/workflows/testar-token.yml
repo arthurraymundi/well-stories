@@ -14,13 +14,16 @@ jobs:
           echo "== Conta"
           curl -s "$API/me?fields=user_id,username&access_token=$IG_TOKEN" | jq '{username, ok: (.user_id != null), erro: .error.message}'
           echo "== Limite de publicação"
-          curl -s "$API/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config&access_token=$IG_TOKEN" | jq -c .
+          curl -s "$API/me/content_publishing_limit?fields=quota_usage,config&access_token=$IG_TOKEN" | jq -c '{data, erro: .error.message}'
+          echo "== Métricas da conta (testa a permissão de insights)"
+          curl -s "$API/me/insights?metric=reach,views&period=day&metric_type=total_value&access_token=$IG_TOKEN" | jq -c '{metricas: [.data[]? | {(.name): .total_value.value}], erro: .error.message}'
           echo "== Métricas do último post do feed"
-          MID=$(curl -s "$API/$IG_USER_ID/media?fields=id,media_product_type,timestamp&limit=1&access_token=$IG_TOKEN" | jq -r '.data[0].id // empty')
+          MID=$(curl -s "$API/me/media?fields=id,media_product_type,timestamp&limit=1&access_token=$IG_TOKEN" | jq -r '.data[0].id // empty')
           if [ -n "$MID" ]; then
             curl -s "$API/$MID/insights?metric=reach,likes,saved,shares,views&access_token=$IG_TOKEN" | jq -c '{metricas: [.data[]? | {(.name): .values[0].value}] , erro: .error.message}'
           else echo "nenhum post no feed ainda"; fi
           echo "== Métricas dos stories no ar"
-          curl -s "$API/$IG_USER_ID/stories?fields=id,timestamp&access_token=$IG_TOKEN" | jq -r '.data[]?.id' | head -3 | while read SID; do
+          curl -s "$API/me/stories?fields=id,timestamp&access_token=$IG_TOKEN" | tee /tmp/st.json | jq -r '.data[]?.id' | head -3 | while read SID; do
             curl -s "$API/$SID/insights?metric=reach,views,shares,navigation&access_token=$IG_TOKEN" | jq -c '{story: "'$SID'", metricas: [.data[]? | {(.name): .values[0].value}], erro: .error.message}'
           done
+          echo "stories no ar: $(jq '.data | length' /tmp/st.json 2>/dev/null) $(jq -c .error.message /tmp/st.json)"
