@@ -26,4 +26,4 @@ jobs:
           git config user.name "robo-stories"
           git config user.email "robo-stories@users.noreply.github.com"
           git add publicados.json
-          git diff --cached --quiet || (git commit -m "Stories publicados" && git push)
+          git diff --cached --quiet || (git commit -m "Stories publicados" && git pull --rebase && git push)
