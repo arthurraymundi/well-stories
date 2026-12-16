@@ -27,3 +27,8 @@ jobs:
             curl -s "$API/$SID/insights?metric=reach,views,shares,navigation&access_token=$IG_TOKEN" | jq -c '{story: "'$SID'", metricas: [.data[]? | {(.name): .values[0].value}], erro: .error.message}'
           done
           echo "stories no ar: $(jq '.data | length' /tmp/st.json 2>/dev/null) $(jq -c .error.message /tmp/st.json)"
+          echo "== Teste de envio de Reels (cria o container e NÃO publica)"
+          URL="https://raw.githubusercontent.com/${{ github.repository }}/main/feed/midia/2026-12-21-adivinha.mp4"
+          CID=$(curl -s -X POST "$API/me/media" --data-urlencode "media_type=REELS" --data-urlencode "video_url=$URL" --data-urlencode "access_token=$IG_TOKEN" | tee /tmp/c.json | jq -r '.id // empty')
+          echo "container: ${CID:-erro $(jq -c .error.message /tmp/c.json)}"
+          for i in 1 2 3 4 5 6 7 8; do [ -z "$CID" ] && break; S=$(curl -s "$API/$CID?fields=status_code,status&access_token=$IG_TOKEN"); echo "$S"; echo "$S" | grep -q '"FINISHED"\|"ERROR"' && break; sleep 20; done
