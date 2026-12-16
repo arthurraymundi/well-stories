@@ -30,6 +30,11 @@
     "layout": "mascote"
   },
   {
+    "arquivo": "stories/2026-12-16-promo-1.jpg",
+    "quando": "2026-12-16T08:04:00-03:00",
+    "layout": "preco"
+  },
+  {
     "arquivo": "stories/2026-12-16-3.jpg",
     "quando": "2026-12-16T12:00:00-03:00",
     "layout": "comida"
@@ -38,6 +43,11 @@
     "arquivo": "stories/2026-12-16-4.jpg",
     "quando": "2026-12-16T12:02:00-03:00",
     "layout": "conversa"
+  },
+  {
+    "arquivo": "stories/2026-12-16-promo-2.jpg",
+    "quando": "2026-12-16T12:04:00-03:00",
+    "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-16-5.jpg",
@@ -53,6 +63,16 @@
     "arquivo": "stories/2026-12-16-7.jpg",
     "quando": "2026-12-16T20:04:00-03:00",
     "layout": "conversa"
+  },
+  {
+    "arquivo": "stories/2026-12-16-promo-3.jpg",
+    "quando": "2026-12-16T21:00:00-03:00",
+    "layout": "preco"
+  },
+  {
+    "arquivo": "stories/2026-12-16-promo-4.jpg",
+    "quando": "2026-12-16T21:02:00-03:00",
+    "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-17-1.jpg",
