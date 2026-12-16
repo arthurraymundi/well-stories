@@ -25,14 +25,14 @@
     "layout": "mascote"
   },
   {
-    "arquivo": "stories/2026-12-16-2.jpg",
-    "quando": "2026-12-16T08:02:00-03:00",
-    "layout": "mascote"
-  },
-  {
     "arquivo": "stories/2026-12-16-promo-1.jpg",
     "quando": "2026-12-16T08:04:00-03:00",
     "layout": "preco"
+  },
+  {
+    "arquivo": "stories/2026-12-16-2.jpg",
+    "quando": "2026-12-16T10:00:00-03:00",
+    "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-16-3.jpg",
@@ -40,29 +40,24 @@
     "layout": "comida"
   },
   {
-    "arquivo": "stories/2026-12-16-4.jpg",
-    "quando": "2026-12-16T12:02:00-03:00",
-    "layout": "conversa"
-  },
-  {
     "arquivo": "stories/2026-12-16-promo-2.jpg",
-    "quando": "2026-12-16T12:04:00-03:00",
+    "quando": "2026-12-16T13:00:00-03:00",
     "layout": "mascote"
   },
   {
+    "arquivo": "stories/2026-12-16-4.jpg",
+    "quando": "2026-12-16T15:00:00-03:00",
+    "layout": "conversa"
+  },
+  {
     "arquivo": "stories/2026-12-16-5.jpg",
-    "quando": "2026-12-16T20:00:00-03:00",
+    "quando": "2026-12-16T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-16-6.jpg",
-    "quando": "2026-12-16T20:02:00-03:00",
+    "quando": "2026-12-16T20:30:00-03:00",
     "layout": "mascote"
-  },
-  {
-    "arquivo": "stories/2026-12-16-7.jpg",
-    "quando": "2026-12-16T20:04:00-03:00",
-    "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-16-promo-3.jpg",
@@ -70,8 +65,13 @@
     "layout": "preco"
   },
   {
+    "arquivo": "stories/2026-12-16-7.jpg",
+    "quando": "2026-12-16T21:30:00-03:00",
+    "layout": "conversa"
+  },
+  {
     "arquivo": "stories/2026-12-16-promo-4.jpg",
-    "quando": "2026-12-16T21:02:00-03:00",
+    "quando": "2026-12-16T22:30:00-03:00",
     "layout": "mascote"
   },
   {
@@ -81,7 +81,7 @@
   },
   {
     "arquivo": "stories/2026-12-17-2.jpg",
-    "quando": "2026-12-17T08:02:00-03:00",
+    "quando": "2026-12-17T10:00:00-03:00",
     "layout": "mascote"
   },
   {
@@ -91,22 +91,22 @@
   },
   {
     "arquivo": "stories/2026-12-17-4.jpg",
-    "quando": "2026-12-17T12:02:00-03:00",
+    "quando": "2026-12-17T15:00:00-03:00",
     "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-17-5.jpg",
-    "quando": "2026-12-17T20:00:00-03:00",
+    "quando": "2026-12-17T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-17-6.jpg",
-    "quando": "2026-12-17T20:02:00-03:00",
+    "quando": "2026-12-17T20:30:00-03:00",
     "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-17-7.jpg",
-    "quando": "2026-12-17T20:04:00-03:00",
+    "quando": "2026-12-17T21:30:00-03:00",
     "layout": "conversa"
   },
   {
@@ -116,7 +116,7 @@
   },
   {
     "arquivo": "stories/2026-12-18-2.jpg",
-    "quando": "2026-12-18T08:02:00-03:00",
+    "quando": "2026-12-18T10:00:00-03:00",
     "layout": "mascote"
   },
   {
@@ -126,22 +126,22 @@
   },
   {
     "arquivo": "stories/2026-12-18-4.jpg",
-    "quando": "2026-12-18T12:02:00-03:00",
+    "quando": "2026-12-18T15:00:00-03:00",
     "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-18-5.jpg",
-    "quando": "2026-12-18T20:00:00-03:00",
+    "quando": "2026-12-18T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-18-6.jpg",
-    "quando": "2026-12-18T20:02:00-03:00",
+    "quando": "2026-12-18T20:30:00-03:00",
     "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-18-7.jpg",
-    "quando": "2026-12-18T20:04:00-03:00",
+    "quando": "2026-12-18T21:30:00-03:00",
     "layout": "conversa"
   },
   {
@@ -151,7 +151,7 @@
   },
   {
     "arquivo": "stories/2026-12-19-2.jpg",
-    "quando": "2026-12-19T08:02:00-03:00",
+    "quando": "2026-12-19T10:00:00-03:00",
     "layout": "mascote"
   },
   {
@@ -161,22 +161,22 @@
   },
   {
     "arquivo": "stories/2026-12-19-4.jpg",
-    "quando": "2026-12-19T12:02:00-03:00",
+    "quando": "2026-12-19T15:00:00-03:00",
     "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-19-5.jpg",
-    "quando": "2026-12-19T20:00:00-03:00",
+    "quando": "2026-12-19T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-19-6.jpg",
-    "quando": "2026-12-19T20:02:00-03:00",
+    "quando": "2026-12-19T20:30:00-03:00",
     "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-19-7.jpg",
-    "quando": "2026-12-19T20:04:00-03:00",
+    "quando": "2026-12-19T21:30:00-03:00",
     "layout": "conversa"
   },
   {
@@ -186,7 +186,7 @@
   },
   {
     "arquivo": "stories/2026-12-20-2.jpg",
-    "quando": "2026-12-20T08:02:00-03:00",
+    "quando": "2026-12-20T10:00:00-03:00",
     "layout": "mascote"
   },
   {
@@ -196,22 +196,22 @@
   },
   {
     "arquivo": "stories/2026-12-20-4.jpg",
-    "quando": "2026-12-20T12:02:00-03:00",
+    "quando": "2026-12-20T15:00:00-03:00",
     "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-20-5.jpg",
-    "quando": "2026-12-20T20:00:00-03:00",
+    "quando": "2026-12-20T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-20-6.jpg",
-    "quando": "2026-12-20T20:02:00-03:00",
+    "quando": "2026-12-20T20:30:00-03:00",
     "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-20-7.jpg",
-    "quando": "2026-12-20T20:04:00-03:00",
+    "quando": "2026-12-20T21:30:00-03:00",
     "layout": "conversa"
   },
   {
@@ -221,7 +221,7 @@
   },
   {
     "arquivo": "stories/2026-12-21-2.jpg",
-    "quando": "2026-12-21T08:02:00-03:00",
+    "quando": "2026-12-21T10:00:00-03:00",
     "layout": "mascote"
   },
   {
@@ -231,22 +231,22 @@
   },
   {
     "arquivo": "stories/2026-12-21-4.jpg",
-    "quando": "2026-12-21T12:02:00-03:00",
+    "quando": "2026-12-21T15:00:00-03:00",
     "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-21-5.jpg",
-    "quando": "2026-12-21T20:00:00-03:00",
+    "quando": "2026-12-21T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-21-6.jpg",
-    "quando": "2026-12-21T20:02:00-03:00",
+    "quando": "2026-12-21T20:30:00-03:00",
     "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-21-7.jpg",
-    "quando": "2026-12-21T20:04:00-03:00",
+    "quando": "2026-12-21T21:30:00-03:00",
     "layout": "conversa"
   },
   {
@@ -256,7 +256,7 @@
   },
   {
     "arquivo": "stories/2026-12-22-2.jpg",
-    "quando": "2026-12-22T08:02:00-03:00",
+    "quando": "2026-12-22T10:00:00-03:00",
     "layout": "mascote"
   },
   {
@@ -266,22 +266,22 @@
   },
   {
     "arquivo": "stories/2026-12-22-4.jpg",
-    "quando": "2026-12-22T12:02:00-03:00",
+    "quando": "2026-12-22T15:00:00-03:00",
     "layout": "conversa"
   },
   {
     "arquivo": "stories/2026-12-22-5.jpg",
-    "quando": "2026-12-22T20:00:00-03:00",
+    "quando": "2026-12-22T18:00:00-03:00",
     "layout": "comida"
   },
   {
     "arquivo": "stories/2026-12-22-6.jpg",
-    "quando": "2026-12-22T20:02:00-03:00",
+    "quando": "2026-12-22T20:30:00-03:00",
     "layout": "mascote"
   },
   {
     "arquivo": "stories/2026-12-22-7.jpg",
-    "quando": "2026-12-22T20:04:00-03:00",
+    "quando": "2026-12-22T21:30:00-03:00",
     "layout": "conversa"
   }
 ]
