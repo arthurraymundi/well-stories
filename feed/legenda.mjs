@@ -5,6 +5,7 @@ const ACAO = {
   carrossel: { nome: "salvar", teste: /salv/i },
   whatsapp: { nome: "link na bio", teste: /link na bio/i },
   reacao: { nome: "marcar alguém", teste: /marc/i },
+  promo: { nome: "link na bio", teste: /link na bio/i },
 };
 const PROIBIDO = [
   [/antes e depois/i, "antes e depois"],
@@ -29,7 +30,7 @@ export function checarLegenda(texto, formato, primeirasAnteriores = []) {
   if (/https?:\/\/|www\.|\.com\b|\.br\b/i.test(texto)) p.push("tem link na legenda (use \"link na bio\")");
   const acao = ACAO[formato];
   if (acao && !acao.teste.test(texto)) p.push(`falta a ação principal: ${acao.nome}`);
-  if (formato !== "whatsapp" && /link na bio|assin|R\$/i.test(texto)) p.push("venda direta só no post de demonstração (quinta)");
+  if (!["whatsapp", "promo"].includes(formato) && /link na bio|assin|R\$/i.test(texto)) p.push("venda direta só no post de demonstração (quinta) ou de promoção");
   for (const [re, nome] of PROIBIDO) if (re.test(texto)) p.push(`proibido: ${nome}`);
   if (/\d+\s*(kcal|calorias)/i.test(texto) && !/~|≈|cerca de|aprox|estimativa|estimad/i.test(texto))
     p.push("caloria sem marcar como estimativa");

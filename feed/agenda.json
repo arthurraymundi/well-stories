@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-16-promo-cachorro",
+    "data": "2026-12-16",
+    "horario": "19:00",
+    "formato": "promo",
+    "tipo": "REELS",
+    "midia": "midia/2026-12-16-promo-cachorro.mp4",
+    "capa": "midia/2026-12-16-promo-cachorro-capa.jpg",
+    "aprovado": false,
+    "legenda": "Eu tentando alcançar o Well por R$ 14,90 🐶\n\nÚltimo dia: depois de hoje fica R$ 19,90/mês.\nManda a foto do prato no WhatsApp\ne o Well registra tudo pra você.\n\nLink na bio 💚\n\n#wellnozap #diariodealimentacao #promocao"
+  },
+  {
     "id": "2026-12-21-adivinha",
     "data": "2026-12-21",
     "formato": "adivinha",
