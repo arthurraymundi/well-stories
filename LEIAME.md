@@ -31,3 +31,10 @@ Fica na pasta `feed/` e roda pelo workflow "Feed do Well", a cada 30 minutos.
 - **Trava contra post repetido:** anota cada passo em `feed/publicados.json`, reaproveita o mesmo container se a rodada anterior caiu, e antes de publicar procura no perfil um post com a mesma legenda.
 - Post atrasado mais de 3 horas é pulado (`atraso_maximo_horas`).
 - Teste sem publicar: `SIMULAR=1 AGORA=2026-12-21T19:05:00-03:00 node feed/publicar-feed.mjs`.
+
+## Métricas (Etapa 3)
+
+`metricas/coletar.mjs` roda de hora em hora (`.github/workflows/metricas.yml`):
+- **Stories:** entre 12h e 24h no ar, guarda alcance, views, respostas, compartilhamentos e navegação (a Meta apaga depois de 24h).
+- **Feed:** guarda os números com 1 dia e com 7 dias: alcance, views, curtidas, comentários, salvamentos, compartilhamentos e, nos Reels, tempo médio assistido.
+- Resultado em `metricas/metricas.json` e `metricas/metricas.csv` (abre no Excel/Sheets).

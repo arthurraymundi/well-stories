@@ -1,0 +1,27 @@
+name: Métricas do Well
+on:
+  schedule:
+    - cron: "20 * * * *"   # de hora em hora
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: stories
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Coletar métricas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_HOST: ${{ vars.IG_HOST }}
+        run: node metricas/coletar.mjs
+      - name: Guardar métricas
+        run: |
+          git config user.name "robo-metricas"
+          git config user.email "robo-metricas@users.noreply.github.com"
+          git add metricas/
+          git diff --cached --quiet || (git commit -m "Métricas: nova coleta" && git pull --rebase && git push)
