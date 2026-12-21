@@ -1,0 +1,42 @@
+{
+  "stories": {
+    "stories/2026-12-20-6.jpg": {
+      "id": "18107648174040006",
+      "publicado_em": "2026-12-20T23:33:23.356Z",
+      "coletado_em": "2026-12-21T22:06:14.348Z",
+      "horas_no_ar": 22.5,
+      "reach": 26,
+      "views": 27,
+      "replies": 1,
+      "shares": 0,
+      "navigation": 26,
+      "total_interactions": 2
+    },
+    "stories/2026-12-20-7.jpg": {
+      "id": "17915792535580385",
+      "publicado_em": "2026-12-21T00:33:39.033Z",
+      "coletado_em": "2026-12-21T22:06:14.348Z",
+      "horas_no_ar": 21.5,
+      "reach": 24,
+      "views": 26,
+      "replies": 1,
+      "shares": 0,
+      "navigation": 26,
+      "total_interactions": 2
+    }
+  },
+  "feed": {
+    "2026-12-16-promo-cachorro": {
+      "media_id": "17893472814478478",
+      "link": "https://www.instagram.com/reel/DhBqMe1Banh/",
+      "publicado_em": "2026-12-16T22:19:17.273Z",
+      "tipo": "REELS"
+    },
+    "2026-12-21-adivinha": {
+      "media_id": "18049546766835798",
+      "link": "https://www.instagram.com/reel/DhOgXRRzxPG/",
+      "publicado_em": "2026-12-21T22:03:29.196Z",
+      "tipo": "REELS"
+    }
+  }
+}
