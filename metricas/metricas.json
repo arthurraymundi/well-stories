@@ -75,26 +75,38 @@
     "stories/2026-12-21-5.jpg": {
       "id": "18504548968110954",
       "publicado_em": "2026-12-21T21:03:35.470Z",
-      "coletado_em": "2026-12-22T11:44:13.013Z",
-      "horas_no_ar": 14.7,
-      "reach": 16,
-      "views": 27,
+      "coletado_em": "2026-12-22T19:26:52.162Z",
+      "horas_no_ar": 22.4,
+      "reach": 30,
+      "views": 43,
       "replies": 1,
       "shares": 0,
-      "navigation": 18,
+      "navigation": 35,
       "total_interactions": 2
     },
     "stories/2026-12-21-6.jpg": {
       "id": "18114153107564033",
       "publicado_em": "2026-12-21T23:33:23.280Z",
-      "coletado_em": "2026-12-22T11:44:13.013Z",
-      "horas_no_ar": 12.2,
-      "reach": 17,
-      "views": 19,
+      "coletado_em": "2026-12-22T19:26:52.162Z",
+      "horas_no_ar": 19.9,
+      "reach": 30,
+      "views": 34,
       "replies": 1,
       "shares": 0,
-      "navigation": 17,
+      "navigation": 32,
       "total_interactions": 2
+    },
+    "stories/2026-12-21-7.jpg": {
+      "id": "17907256641375782",
+      "publicado_em": "2026-12-22T00:33:29.200Z",
+      "coletado_em": "2026-12-22T19:26:52.162Z",
+      "horas_no_ar": 18.9,
+      "reach": 28,
+      "views": 33,
+      "replies": 0,
+      "shares": 0,
+      "navigation": 28,
+      "total_interactions": 1
     }
   },
   "feed": {
