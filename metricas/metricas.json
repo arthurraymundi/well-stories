@@ -111,13 +111,49 @@
     "stories/2026-12-22-1.jpg": {
       "id": "18132750514977824",
       "publicado_em": "2026-12-22T11:03:28.111Z",
-      "coletado_em": "2026-12-23T00:33:00.783Z",
-      "horas_no_ar": 13.5,
-      "reach": 29,
-      "views": 36,
+      "coletado_em": "2026-12-23T07:20:38.464Z",
+      "horas_no_ar": 20.3,
+      "reach": 35,
+      "views": 42,
       "replies": 1,
       "shares": 0,
+      "navigation": 38,
+      "total_interactions": 2
+    },
+    "stories/2026-12-22-2.jpg": {
+      "id": "17932861737428968",
+      "publicado_em": "2026-12-22T13:02:55.158Z",
+      "coletado_em": "2026-12-23T07:20:38.464Z",
+      "horas_no_ar": 18.3,
+      "reach": 34,
+      "views": 41,
+      "replies": 3,
+      "shares": 0,
+      "navigation": 37,
+      "total_interactions": 5
+    },
+    "stories/2026-12-22-3.jpg": {
+      "id": "18123377348008857",
+      "publicado_em": "2026-12-22T15:03:33.392Z",
+      "coletado_em": "2026-12-23T07:20:38.464Z",
+      "horas_no_ar": 16.3,
+      "reach": 32,
+      "views": 36,
+      "replies": 2,
+      "shares": 0,
       "navigation": 32,
+      "total_interactions": 3
+    },
+    "stories/2026-12-22-4.jpg": {
+      "id": "18148222591521170",
+      "publicado_em": "2026-12-22T18:03:31.177Z",
+      "coletado_em": "2026-12-23T07:20:38.464Z",
+      "horas_no_ar": 13.3,
+      "reach": 25,
+      "views": 32,
+      "replies": 1,
+      "shares": 0,
+      "navigation": 28,
       "total_interactions": 2
     }
   },
