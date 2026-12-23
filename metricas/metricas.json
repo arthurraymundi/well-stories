@@ -107,6 +107,18 @@
       "shares": 0,
       "navigation": 30,
       "total_interactions": 0
+    },
+    "stories/2026-12-22-1.jpg": {
+      "id": "18132750514977824",
+      "publicado_em": "2026-12-22T11:03:28.111Z",
+      "coletado_em": "2026-12-23T00:33:00.783Z",
+      "horas_no_ar": 13.5,
+      "reach": 29,
+      "views": 36,
+      "replies": 1,
+      "shares": 0,
+      "navigation": 32,
+      "total_interactions": 2
     }
   },
   "feed": {
