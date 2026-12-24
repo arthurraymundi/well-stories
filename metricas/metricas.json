@@ -198,7 +198,20 @@
       "media_id": "17893472814478478",
       "link": "https://www.instagram.com/reel/DhBqMe1Banh/",
       "publicado_em": "2026-12-16T22:19:17.273Z",
-      "tipo": "REELS"
+      "tipo": "REELS",
+      "dia_7": {
+        "coletado_em": "2026-12-24T02:43:09.165Z",
+        "reach": 126,
+        "views": 224,
+        "likes": 13,
+        "comments": 5,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 20,
+        "ig_reels_avg_watch_time": 4731,
+        "ig_reels_video_view_total_time": 671815,
+        "tempo_medio_assistido_s": 4.7
+      }
     },
     "2026-12-21-adivinha": {
       "media_id": "18049546766835798",
